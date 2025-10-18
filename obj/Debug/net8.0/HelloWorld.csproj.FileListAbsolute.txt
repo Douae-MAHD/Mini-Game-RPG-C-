@@ -1,0 +1,28 @@
+C:\Users\pc\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+C:\Users\pc\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+C:\Users\pc\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+C:\Users\pc\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+C:\Users\pc\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+C:\Users\pc\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.dll
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\refint\HelloWorld.dll
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.pdb
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\bin\Debug\net8.0\HelloWorld.exe
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\bin\Debug\net8.0\HelloWorld.deps.json
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\bin\Debug\net8.0\HelloWorld.dll
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\bin\Debug\net8.0\HelloWorld.pdb
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+E:\Disk D Douae\Utilisateurs\HELLOWORLD\obj\Debug\net8.0\ref\HelloWorld.dll
